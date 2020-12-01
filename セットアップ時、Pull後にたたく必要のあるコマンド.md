@@ -8,7 +8,7 @@ cd [project-root]
 
 (コンテナを起動していない場合は
 docker-compose up -d
-}
+)
 
 docker-compose exec [container] bash
 ```
