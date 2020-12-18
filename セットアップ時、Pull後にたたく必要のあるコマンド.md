@@ -21,7 +21,7 @@ php artisan key:generate
 php artisan jwt:secret
 ```
 
-## PR後に実行する必要ある可能性あり
+## Pull後に実行する必要ある可能性あり
 ### laravel
 
 ```
@@ -34,5 +34,6 @@ php artisan migrate
 ```
 npm install
 npm run codegen
+npm run sync-validation
 npm run dev
 ```
